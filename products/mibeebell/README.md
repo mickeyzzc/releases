@@ -2,7 +2,7 @@
 
 **Lightweight self-hosted alert hub — one small binary between everything that alerts and everyone who needs to hear about it.**
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Product site](https://bell.mickeyzzc.tech) · [Documentation](https://www.mickeybee.cn/docs/mibeebell) · [← All products](../../README.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Product site](https://bell.mickeyzzc.top) · [Documentation](https://www.mickeybee.cn/docs/mibeebell) · [← All products](../../README.md)
 
 | | |
 |---|---|
